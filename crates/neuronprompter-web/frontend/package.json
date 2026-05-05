@@ -21,7 +21,7 @@
     "@typescript-eslint/eslint-plugin": "^8.57.2",
     "@typescript-eslint/parser": "^8.57.2",
     "eslint": "^10.1.0",
-    "jsdom": "^29.0.1",
+    "jsdom": "^29.1.1",
     "typescript": "^6.0.2",
     "vite": "^8.0.2",
     "vite-plugin-solid": "^2.11.0",
